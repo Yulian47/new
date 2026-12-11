@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f2f4f7;color:#1d2733}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;background:#1f4e79;color:#fff}
+.bar a,.bar .link{color:#fff;margin-left:18px}
+.inline{display:inline}
+.main{max-width:860px;margin:24px auto;padding:0 16px 120px}
+.box{background:#fff;border-radius:12px;padding:24px;margin-bottom:20px;box-shadow:0 2px 10px #0000000d}
+.narrow{max-width:400px;margin:12vh auto}
+h1{font-size:24px;margin:0 0 16px}
+h2{font-size:20px;margin:0 0 16px}
+label{display:block;margin-bottom:14px;font-weight:500}
+input:not([type=checkbox]):not([type=file]),textarea{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid #cfd6df;border-radius:8px;font:inherit}
+textarea{resize:vertical}
+input[type=file]{display:block;margin-top:8px}
+button{background:#1f4e79;color:#fff;border:0;border-radius:8px;padding:11px 22px;font:inherit;font-weight:600;cursor:pointer}
+button.secondary{background:#e3eaf2;color:#1f4e79}
+button.link{background:none;padding:0;font-weight:400;text-decoration:underline}
+.muted{color:#6b7684;font-weight:400}
+.alert{padding:12px 16px;border-radius:8px;margin-bottom:16px}
+.ok{background:#e3f5e8;color:#17602d}
+.err{background:#fdecea;color:#8a1c12}
+.imgfield{margin-bottom:14px}
+.imgfield .lbl{display:block;font-weight:500;margin-bottom:6px}
+.imgfield img{max-height:160px;border-radius:8px;border:1px solid #e1e5ea}
+.noimg{width:200px;height:110px;display:grid;place-items:center;background:#f2f4f7;border:1px dashed #cfd6df;border-radius:8px;color:#8a95a3;font-size:14px}
+.check{display:flex;align-items:center;gap:6px;font-weight:400;margin-top:6px}
+.danger{color:#a3261a}
+.item{border:1px solid #e1e5ea;border-radius:10px;padding:16px;margin:0 0 16px}
+.item legend{font-weight:600;padding:0 6px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-bottom:16px}
+.thumb{margin:0;font-weight:400}
+.thumb img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.thumb span{display:flex;gap:6px;align-items:center;font-size:14px;margin-top:4px}
+.savebar{position:fixed;left:0;right:0;bottom:0;background:#fffffff2;border-top:1px solid #e1e5ea;padding:12px;text-align:center;z-index:5}
+.savebar button{padding:13px 40px;font-size:17px}
